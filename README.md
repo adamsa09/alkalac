@@ -2,6 +2,11 @@
 
 Alkalac is an autonomous floating water neutralization device designed to combat lake acidification and restore aquatic biodiversity. The device monitors water pH on a continuous basis and automatically dispenses crushed limestone when acidity exceeds safe thresholds, replacing the polluting and labor-intensive process of manual liming.
 
+<p>
+  <img src="photos/jpg/IMG_3292.jpg" alt="Alkalac floating during a pool test" width="58%">
+  <img src="photos/jpg/IMG_3311.jpg" alt="Close-up of Alkalac's solar panel and sealed housing" width="38%">
+</p>
+
 ---
 
 ## Features
